@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Catálogo - Ferretería Cristal</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- ================= LOADER ================= -->
+
+<div class="loader" id="loader">
+    <div class="loader-content">
+        <h1>Ferretería Cristal</h1>
+        <div class="loader-bar">
+            <div class="loader-progress"></div>
+        </div>
+    </div>
+</div>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">Ferretería Cristal</div>
+
+        <div class="menu-toggle" id="menuToggle">☰</div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="about.html">Nosotros</a></li>
+            <li><a href="catalog.html">Catálogo</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+
+        </ul>
+
+        <div class="cart-icon">
+            🛒 <span id="cart-count">0</span>
+        </div>
+
+    </nav>
+
+</header>
+
+<!-- ================= HEADER PAGE ================= -->
+
+<section class="page-header">
+
+    <h1>Catálogo Inteligente</h1>
+    <p>Explora herramientas, materiales y maquinaria profesional.</p>
+
+</section>
+
+<!-- ================= BUSCADOR ================= -->
+
+<section class="search-section">
+
+    <input type="text" id="searchInput" placeholder="Buscar productos...">
+
+</section>
+
+<!-- ================= FILTROS ================= -->
+
+<section class="filters-section">
+
+    <button class="filter-btn active" data-category="Todos">Todos</button>
+
+    <button class="filter-btn" data-category="Herramientas">Herramientas</button>
+    <button class="filter-btn" data-category="Maquinaria">Maquinaria</button>
+    <button class="filter-btn" data-category="Accesorios">Accesorios</button>
+
+    <button class="filter-btn" data-category="Construcción">Construcción</button>
+    <button class="filter-btn" data-category="Fontanería">Fontanería</button>
+    <button class="filter-btn" data-category="Carpintería">Carpintería</button>
+    <button class="filter-btn" data-category="Electricidad">Electricidad</button>
+    <button class="filter-btn" data-category="Pintura">Pintura</button>
+    <button class="filter-btn" data-category="Seguridad">Seguridad</button>
+    <button class="filter-btn" data-category="Adhesivos">Adhesivos</button>
+
+</section>
+
+<!-- ================= PRODUCTOS ================= -->
+
+<section class="products-grid">
+    <!-- JS inyecta productos aquí desde products.js -->
+</section>
+
+<!-- ================= CARRITO ================= -->
+
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<aside class="sidebar-cart" id="sidebarCart">
+
+    <div class="cart-header">
+        <h2>🛒 Tu Carrito</h2>
+        <button id="closeCart">✕</button>
+    </div>
+
+    <ul id="cart-items"></ul>
+
+    <div class="cart-footer">
+        <h3>Total: $<span id="cart-total">0</span></h3>
+        <button class="checkout-btn">Finalizar Compra</button>
+    </div>
+
+</aside>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-section">
+            <h2>Ferretería Cristal</h2>
+            <p>
+                Ferretería moderna especializada en herramientas, maquinaria
+                y materiales de construcción.
+            </p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Contacto</h3>
+            <p>📍 Santo Tomás, El Salvador</p>
+            <p>📞 +503 7777-8888</p>
+            <p>✉ contacto@ferreteriacristal.com</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Horarios</h3>
+            <p>Lunes - Viernes: 8:00 AM - 6:00 PM</p>
+            <p>Sábado: 8:00 AM - 2:00 PM</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Redes Sociales</h3>
+            <div class="footer-socials">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">WhatsApp</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Ferretería Cristal. Todos los derechos reservados.</p>
+    </div>
+
+</footer>
+
+<!-- ================= WHATSAPP FLOAT ================= -->
+
+<a
+    href="https://wa.me/50377778888?text=Hola,%20me%20gustaría%20cotizar%20productos."
+    class="whatsapp-float"
+    target="_blank">
+    💬
+</a>
+
+<!-- ================= SCRIPTS ================= -->
+
+<script src="js/script.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/products.js"></script>
+
+</body>
+</html>
